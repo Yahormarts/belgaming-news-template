@@ -1,0 +1,14 @@
+{
+  "name": "BELGAMING: заголовки и мемы",
+  "short_name": "BELGAMING",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1c1c22",
+  "theme_color": "#e6207f",
+  "lang": "be",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
